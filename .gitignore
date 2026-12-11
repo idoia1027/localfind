@@ -1,0 +1,7 @@
+/build/
+/PrivateAssets/
+.DS_Store
+*.sqlite
+*.sqlite-*
+*.zip
+*.app/
